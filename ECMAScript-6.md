@@ -1,5 +1,3 @@
-# ECMAScript 6
-
 1. grammar
 2. library
 3. iterator
@@ -8,3 +6,5 @@
 6. proxy
 7. class
 8. module
+
+# Grammar
