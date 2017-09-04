@@ -55,7 +55,7 @@ ng serve --open
 
 CLI는 첫번째 Angaulr component를 만들었습니다. 이것은 root component로, `app-root` 라고 합니다. `./src/app/app.component.ts`에서 찾을 수 있습니다.
 
-`app-root` component 파일을 열고 `title` property를 Welcom to app! 에서 Welcome to My first Angular App!! 으로 수정합니다.
+`app-root` component 파일을 열고 `title` property를 *Welcom to app!* 에서 *Welcome to My first Angular App!!* 으로 수정합니다.
 
 ``` javascript
 /* src/app/app.component.ts */
