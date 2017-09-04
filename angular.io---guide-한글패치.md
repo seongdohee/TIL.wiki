@@ -1,7 +1,14 @@
 영알못이 번역하는 [angular.io](https://angular.io/guide/)이므로 오역이 넘칩니다.....참고하지 말아주세요. 개인공부용!!
 
+### [#](quickStart) QuickStart
+1. 개발환경 설정
+2. 새 프로젝트 생성
+3. 어플리케이션 실행
+4. 첫번째 Angular component 편집
 
-# QuickStart
+
+
+<h1 id="quickStart">QuickStart</h1>
 
 좋은 도구를 사용하면 모든 것을 직접 개발하는 것보다 어플리케이션을 쉽고 빠르게 개발할 수 있습니다.
 
