@@ -64,3 +64,16 @@ export class AppComponent {
   title = 'My First Angular App';
 }
 ```
+
+브라우저는 자동으로 변경한 title을 리로드 합니다. 멋져보이지만, 더 보기 좋게 바꿀 수 있습니다.
+`src/app/app.component.css`파일을 열고 아래와 같이 style을 적용합니다.
+
+```css
+/* src/app/app.component.css */
+
+h1 {
+  color: #369;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 250%;
+}
+```
