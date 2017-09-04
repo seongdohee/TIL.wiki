@@ -1,4 +1,5 @@
-원본 페이지는 [이곳](https://angular.io/guide/quickstart)을 참고하세요.
+<u>원본 페이지는 [이곳](https://angular.io/guide/quickstart)을 참고하세요.</u>  
+오역이 넘치므로 번역 내용을 맹신하지 마시고 반드시 원본 페이지 참고바랍니다...ㅠㅠ
 
 # QuickStart
 
