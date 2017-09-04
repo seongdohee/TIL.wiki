@@ -1,0 +1,78 @@
+# QuickStart
+
+좋은 도구를 사용하면 모든 것을 직접 개발하는 것보다 어플리케이션을 쉽고 빠르게 개발할 수 있습니다.
+
+[Angular Cli](https://cli.angular.io/)는 프로젝트를 만들고, 파일을 추가할 수 있으며, 테스트, 번들링 및 배포와 같은 다양한 개발 task를 수행할 수 있는 **command line** 도구 입니다.
+
+이 가이드의 목표는 Angular 프로젝트의 기본 권장 사항([Style Guide](https://angular.io/guide/styleguide))을 준수하면서 [Angular Cli](https://cli.angular.io/)를 사용하여 `TypeScript`로 간단한 Angular 어플리케이션을 작성하고 실행하는 것입니다.
+
+이 장의 끝 부분에서는 [Angular Cli](https://cli.angular.io/)를 사용한 개발의 기본 지식과 실제 어플리케이션 개발을 위한 이 가이드의 예제를 가질 것입니다.
+
+[다운로드](https://angular.io/generated/zips/cli-quickstart/cli-quickstart.zip) 링크를 통해 해당 예제를 다운로드 할 수도 있습니다.
+
+## Step 1. 개발 환경 설정
+
+개발 전에, 먼저 개발 환경 설정이 필요합니다.  
+
+[Node.js 및 npm](https://nodejs.org/en/download/)이 설치 되어 있지 않은 경우, 설치를 진행하십시오.
+> 터미널, 혹은 콘솔창에서 `node -v` 및 `npm -v`를 실행하여 node 버전이 `6.9.x`, npm 버전이 `3.x.x` 이상인지 확인합니다. 이전 버전에서는 오류가 발생하지만, 최신버전에서는 문제 없이 동작합니다.
+
+global 영역에 [Angular Cli](https://cli.angular.io/)를 설치합니다.
+```
+npm install -g @angular/cli
+```
+
+## Step 2. 새 프로젝트 생성
+
+터미널, 혹은 콘솔창을 실행합니다.
+
+다음 명령어를 실행하여 새 프로젝트 및 뼈대가 되는 어플리케이션을 생성합니다.
+
+```
+ng new my-app
+```
+
+> 인내심을 가지세요. 새 프로젝트를 설정하는 시간의 대부분은 npm 패키지를 설치하는 데 소요됩니다.
+
+## Step 3. 어플리케이션 실행
+
+프로젝트 디렉토리로 이동하여 서버를 실행하십시오.
+```
+cd my-app
+ng serve --open
+```
+`ng serve` 명령은 서버를 실행하고, 파일들을 감시하여 해당 파일이 변경되면 어플리케이션을 재구성합니다.  
+`--open`(또는 `-o`) 옵션을 사용하면 브라우저가 자동으로 `http://localhost:4200`을 실행합니다.  
+
+실행된 앱에서 아래와 같은 메세지를 확인할 수 있습니다.  
+
+![](https://angular.io/generated/images/guide/cli-quickstart/app-works.png)
+
+## Step 4. 첫번째 Angular component 편집
+
+CLI는 첫번째 Angaulr component를 만들었습니다. 이것은 root component로, `app-root` 라고 합니다. `./src/app/app.component.ts`에서 찾을 수 있습니다.
+
+`app-root` component 파일을 열고 `title` property를 *Welcom to app!* 에서 *Welcome to My first Angular App!!* 으로 수정합니다.
+
+``` javascript
+/* src/app/app.component.ts */
+
+export class AppComponent {
+  title = 'My First Angular App';
+}
+```
+
+브라우저는 자동으로 변경한 title을 리로드 합니다. 멋져보이지만, 더 보기 좋게 바꿀 수 있습니다.  
+
+`src/app/app.component.css`파일을 열고 아래와 같이 style을 적용합니다.
+
+```css
+/* src/app/app.component.css */
+
+h1 {
+  color: #369;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 250%;
+}
+```
+![](https://angular.io/generated/images/guide/cli-quickstart/my-first-app.png)
