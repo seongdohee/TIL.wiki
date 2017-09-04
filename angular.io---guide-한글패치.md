@@ -11,4 +11,4 @@
 
 이 장의 끝 부분에서는 [Angular Cli](https://cli.angular.io/)를 사용한 개발의 기본 지식과 실제 어플리케이션 개발을 위한 이 가이드의 예제를 가질 것입니다.
 
-[다운로드](https://angular.io/generated/zips/cli-quickstart/cli-quickstart.zip) 링크를 통해 예제를 다운로드 할 수도 있습니다.
+[다운로드](https://angular.io/generated/zips/cli-quickstart/cli-quickstart.zip) 링크를 통해 해당 예제를 다운로드 할 수도 있습니다.
