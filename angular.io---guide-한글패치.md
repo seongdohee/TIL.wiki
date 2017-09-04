@@ -50,3 +50,14 @@ ng serve --open
 실행된 앱에서 아래와 같은 메세지를 확인할 수 있습니다.  
 
 ![](https://angular.io/generated/images/guide/cli-quickstart/app-works.png)
+
+## Step 4. 첫번째 Angular component 편집
+
+CLI는 첫번째 Angaulr component를 만들었습니다. 이것은 root component로, `app-root` 라고 합니다. `./src/app/app.component.ts`에서 찾을 수 있습니다.
+
+``` javasrcipt
+/*src/app/app.component.ts*/
+export class AppComponent {
+  title = 'My First Angular App';
+}
+```
