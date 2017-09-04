@@ -78,3 +78,4 @@ h1 {
   font-size: 250%;
 }
 ```
+![](https://angular.io/generated/images/guide/cli-quickstart/my-first-app.png)
