@@ -55,8 +55,9 @@ ng serve --open
 
 CLI는 첫번째 Angaulr component를 만들었습니다. 이것은 root component로, `app-root` 라고 합니다. `./src/app/app.component.ts`에서 찾을 수 있습니다.
 
-``` javasrcipt
-/*src/app/app.component.ts*/
+``` javascript
+/* src/app/app.component.ts */
+
 export class AppComponent {
   title = 'My First Angular App';
 }
