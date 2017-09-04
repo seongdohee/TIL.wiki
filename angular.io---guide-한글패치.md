@@ -7,4 +7,6 @@
 
 [Angular Cli](https://cli.angular.io/)는 프로젝트를 만들고, 파일을 추가할 수 있으며, 테스트, 번들링 및 배포와 같은 다양한 개발 task를 수행할 수 있는 **command line** 도구 입니다.
 
-이 가이드의 목표는 Angular 프로젝트의 기본 권장 사항([Style Guide](https://angular.io/guide/styleguide))을 준수하면서 Angular Cli를 사용하여 `TypeScript`로 간단한 Angular 어플리케이션을 작성하고 실행하는 것입니다.
+이 가이드의 목표는 Angular 프로젝트의 기본 권장 사항([Style Guide](https://angular.io/guide/styleguide))을 준수하면서 [Angular Cli](https://cli.angular.io/)를 사용하여 `TypeScript`로 간단한 Angular 어플리케이션을 작성하고 실행하는 것입니다.
+
+이 장의 끝 부분에서는 [Angular Cli](https://cli.angular.io/)를 사용한 개발의 기본 지식을 
