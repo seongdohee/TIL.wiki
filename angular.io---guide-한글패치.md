@@ -47,3 +47,6 @@ ng serve --open
 `ng serve` 명령은 서버를 실행하고, 파일들을 감시하여 해당 파일이 변경되면 어플리케이션을 재구성합니다.
 
 `--open`(또는 `-o`) 옵션을 사용하면 브라우저가 자동으로 `http://localhost:4200`을 실행합니다.
+
+실행된 앱에서 아래와 같은 메세지를 확인할 수 있습니다.
+![](https://angular.io/generated/images/guide/cli-quickstart/app-works.png)
