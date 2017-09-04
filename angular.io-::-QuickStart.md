@@ -1,3 +1,5 @@
+원본 페이지는 [이곳](https://angular.io/guide/quickstart)을 참고하세요.
+
 # QuickStart
 
 좋은 도구를 사용하면 모든 것을 직접 개발하는 것보다 어플리케이션을 쉽고 빠르게 개발할 수 있습니다.
