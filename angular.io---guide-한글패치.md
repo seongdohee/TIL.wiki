@@ -6,3 +6,12 @@
 2. 새 프로젝트 생성
 3. 어플리케이션 실행
 4. 첫번째 Angular component 편집
+
+### [#](https://github.com/seongdohee/TIL/wiki/angular.io---QuickStart) Tutorial
+1. 소개
+2. 히어로 편집기
+3. 상세
+4. 복합적인 component
+5. Service
+6. Routing
+7. HTTP
