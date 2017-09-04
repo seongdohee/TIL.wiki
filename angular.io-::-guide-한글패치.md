@@ -7,7 +7,7 @@
 3. 어플리케이션 실행
 4. 첫번째 Angular component 편집
 
-### [#](https://github.com/seongdohee/TIL/wiki/angular.io---QuickStart) Tutorial
+### [#](https://github.com/seongdohee/TIL/wiki/angular.io-::-Tutorial) Tutorial
 1. 소개
 2. 히어로 편집기
 3. 상세
