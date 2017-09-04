@@ -1,0 +1,10 @@
+영알못이 번역하는 [angular.io](https://angular.io/guide/)이므로 오역이 넘칩니다.....참고하지 말아주세요. 개인공부용!!
+
+
+# QuickStart
+
+좋은 도구를 사용하면 모든 것을 직접 개발하는 것보다 어플리케이션을 쉽고 빠르게 개발할 수 있습니다.
+
+[Angular Cli](https://cli.angular.io/)는 프로젝트를 만들고, 파일을 추가할 수 있으며, 테스트, 번들링 및 배포와 같은 다양한 개발 task를 수행할 수 있는 command line 도구 입니다.
+
+이 가이드의 목표는 Style Guide 권장 사항을 준수하면서 Angular Cli를 사용하여 `TypeScript`
