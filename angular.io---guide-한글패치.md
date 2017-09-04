@@ -9,6 +9,6 @@
 
 이 가이드의 목표는 Angular 프로젝트의 기본 권장 사항([Style Guide](https://angular.io/guide/styleguide))을 준수하면서 [Angular Cli](https://cli.angular.io/)를 사용하여 `TypeScript`로 간단한 Angular 어플리케이션을 작성하고 실행하는 것입니다.
 
-이 장의 끝 부분에서는 [Angular Cli](https://cli.angular.io/)를 사용한 개발의 기본 지식과 이 가이드의 샘플 및 실제 어플리케이션 소스를 가지게 될 것입니다.
+이 장의 끝 부분에서는 [Angular Cli](https://cli.angular.io/)를 사용한 개발의 기본 지식과 실제 어플리케이션 개발을 위한 이 가이드의 예제를 가질 것입니다.
 
 [다운로드](https://angular.io/generated/zips/cli-quickstart/cli-quickstart.zip) 링크를 통해 예제를 다운로드 할 수도 있습니다.
