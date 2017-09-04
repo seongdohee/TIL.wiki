@@ -34,3 +34,5 @@ npm install -g @angular/cli
 ```
 ng new my-app
 ```
+
+> 인내심을 가지세요. 새 프로젝트를 설정하는 시간의 대부분은 npm 패키지를 설치하는 데 소요됩니다.
