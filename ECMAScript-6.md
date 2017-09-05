@@ -89,3 +89,14 @@ console.log(myFunction());     // print 6
 
 > 이터러블은 ES6 이터러블 규약에 따라 값을 여럿 가지며 개별 값을 순회 가능한 객체이다.
 
+```javascript
+function myFunction(a, b){
+ return a + b;
+}
+
+let data = [1, 4];
+
+console.log(myFunction(...data));        // print 5;
+```
+> 펼침 연산자는 `apply()` 메소드를 호출하지 않는다. 실행 결과는 펼침 연산자와 같다.
+
