@@ -121,3 +121,6 @@ array2.push(...array1);
 
 console.log(array2);                   // print 1, 2, 3, 4
 ```
+
+### 여러 배열 펼침
+- 여러 배열을 한 줄의 표현식으로 펼칠 수 있다.
