@@ -14,6 +14,7 @@
 [1-1](#let). let  
 [1-2](#const). const  
 [1-3](#parameter). 파라미터 기본값
+[1-4](#opener). 펼침 연산자
 
 <h2 id="let">1-1. let</h2>
 
@@ -80,3 +81,5 @@ function myFunction(x = 1, y = 2, z = 1 + 2){
 
 console.log(myFunction());     // print 6
 ```
+
+<h2 id="opener">1-4. 펼침 연산자</h2>
