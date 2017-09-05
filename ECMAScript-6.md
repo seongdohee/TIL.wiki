@@ -13,6 +13,8 @@
 
 [1-1](#let). let  
 [1-2](#const). const
+[1-3](#parameter). 파라미터 기본값
+
 <h2 id="let">1-1. let</h2>
 
 ### ECMAScript 6 이전의 변수 ###
@@ -57,3 +59,5 @@ console.log(a.name);          // print 수지
 
 a = {};                       // 참조값 변경으로 읽기전용 에러 발생
 ```
+
+<h2 id="parameter">1-3. 파라미터 기본값</h2>
