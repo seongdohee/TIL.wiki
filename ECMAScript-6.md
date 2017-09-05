@@ -68,4 +68,6 @@ a = {};                       // 참조값 변경으로 읽기전용 에러 발�
 function myFunction(x = 1, y = 2, z = 3){
     return x + y + z;
 }
+
+console.log(myFunction());     // print 6
 ```
