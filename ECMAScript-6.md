@@ -13,7 +13,7 @@
 
 [1-1](#let). let  
 [1-2](#const). const  
-[1-3](#parameter). 파라미터 기본값
+[1-3](#parameter). 파라미터 기본값  
 [1-4](#opener). 펼침 연산자
 
 <h2 id="let">1-1. let</h2>
