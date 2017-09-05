@@ -100,3 +100,24 @@ console.log(myFunction(...data));        // print 5;
 ```
 > 펼침 연산자는 `apply()` 메소드를 호출하지 않는다. 실행 결과는 펼침 연산자와 같다.
 
+### 배열 값을 다른 배열의 일부로 만들기
+- 펼침 연산자로 배열 값을 다른 배열에 부분 편입할 수 있다.
+
+``` javascript
+let array1 = [2, 3, 4];
+let array2 = [1, ...array1, 5, 6, 7];
+
+console.log(array2);                    // print 1, 2, 3, 4, 5, 6, 7
+```
+
+### 배열 값을 다른 배열에 밀어 넣기
+- 배열 끝부분에 다른 배열을 통째로 밀어 넣을 수 있다.
+
+``` javascript
+let array1 = [2, 3, 4];
+let array2 = [1];
+
+array2.push(...array1);
+
+console.log(array2);                   // print 1, 2, 3, 4
+```
