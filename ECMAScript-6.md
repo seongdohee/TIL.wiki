@@ -72,7 +72,7 @@ function myFunction(x = 1, y = 2, z = 3){
 console.log(myFunction());     // print 6
 ```
 
-- 표현식을 사용할 수 있다.
+- 기본값 자리에 표현식을 사용할 수 있다.
 ```javascript
 function myFunction(x = 1, y = 2, z = 1 + 2){
     return x + y + z;
