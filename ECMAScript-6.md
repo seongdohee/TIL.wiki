@@ -124,3 +124,14 @@ console.log(array2);                   // print 1, 2, 3, 4
 
 ### 여러 배열 펼침
 - 여러 배열을 한 줄의 표현식으로 펼칠 수 있다.
+```javascript
+let array1 = [1];
+let array2 = [2];
+let array3 = [...array1, ...array2, ..[3, 4]];
+
+function myFuntion(a, b, c, d, e){
+    return a + b + c + d + e;
+}
+
+console.log(myFunction(...array3, ...array4))      // print 15
+```
