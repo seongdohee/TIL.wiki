@@ -16,6 +16,7 @@
 [1-3](#parameter). 파라미터 기본값  
 [1-4](#opener). 펼침 연산자  
 [1-5](#rest). 나머지 파라미터
+[1-6](#assign). 해체 할당
 
 <h2 id="let">1-1. let</h2>
 
@@ -141,7 +142,7 @@ console.log(myFunction(...array3, ...array4))      // print 15
 
 - 함수의 마지막 파라미터 앞에 `...`을 붙여 사용한다.
 - 개수가 가변적인 함수 인자를 포착하는 용도로 사용한다.
-- 나머지 파라미터는 그 자체가 배열이다.
+- <u>나머지 파라미터는 그 자체가 배열이다.</u>
 
 ```javascript
 function myFunction(a, b, ...args){
@@ -150,3 +151,7 @@ function myFunction(a, b, ...args){
 
 myFunction(1, 2, 3, 4, 5);        // print 3, 4, 5
 ```
+
+<h2 id="assign">1-7. 해체 할당</h2>
+
+- 이터러블이나 객체의 값, 프로퍼티를 각각 배열이나 객체 생성자 리터럴과 비슷한 구문으로 변수에 할당하는 표현식이다.
