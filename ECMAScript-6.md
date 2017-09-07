@@ -15,7 +15,7 @@
 [1-2](#const). const  
 [1-3](#parameter). 파라미터 기본값  
 [1-4](#opener). 펼침 연산자  
-[1-5](#rest). 나머지 파라미터
+[1-5](#rest). 나머지 파라미터  
 [1-6](#assign). 해체 할당
 
 <h2 id="let">1-1. let</h2>
@@ -152,6 +152,6 @@ function myFunction(a, b, ...args){
 myFunction(1, 2, 3, 4, 5);        // print 3, 4, 5
 ```
 
-<h2 id="assign">1-7. 해체 할당</h2>
+<h2 id="assign">1-6. 해체 할당</h2>
 
 - 이터러블이나 객체의 값, 프로퍼티를 각각 배열이나 객체 생성자 리터럴과 비슷한 구문으로 변수에 할당하는 표현식이다.
