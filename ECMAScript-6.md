@@ -141,3 +141,12 @@ console.log(myFunction(...array3, ...array4))      // print 15
 
 - 함수의 마지막 파라미터 앞에 `...`을 붙여 사용한다.
 - 개수가 가변적인 함수 인자를 포착하는 용도로 사용한다.
+- 나머지 파라미터는 그 자체가 배열이다.
+
+```javascript
+function myFunction(a, b, ...args){
+    console.log(ars);
+}
+
+myFunction(1, 2, 3, 4, 5);        // print 3, 4, 5
+```
