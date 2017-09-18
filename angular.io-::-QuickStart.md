@@ -94,3 +94,12 @@ h1 {
 
 먼저, `README.md` 파일을 확인하십시오. CLI 명령어를 어떻게 사용해야 하는지에 대한 기본 정보를 가지고 있습니다. 
 [Angular Cli](https://cli.angular.io/)가 작동하는 방식에 대해 더 알고 싶다면 [Angular CLI repository](https://github.com/angular/angular-cli)와 [Wiki](https://github.com/angular/angular-cli/wiki) 페이지를 방문하십시오.
+
+생성 된 파일은 파일 중 일부는 생소할 수 있습니다.
+
+### *src* 폴더
+
+```
+src
+ㄴ---
+```
