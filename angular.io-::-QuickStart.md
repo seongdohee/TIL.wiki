@@ -101,5 +101,27 @@ h1 {
 
 ```
 src
-ㄴ---
+│
+├ app
+│ ├ app.component.css
+│ ├ app.component.html
+│ ├ app.component.spec.ts
+│ ├ app.component.ts
+│ └ app.module.ts
+│
+├ assets
+│ └ .gitkeep
+│
+├ environments
+│ ├ environment.prod.ts
+│ └ environment.ts
+│
+├ favicon.ico
+├ index.html
+├ main.ts
+├ polyfills.ts
+├ styles.css
+├ test.ts
+├ tsconfig.app.json
+└ tsconfig.spec.json
 ```
