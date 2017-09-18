@@ -79,3 +79,14 @@ h1 {
 }
 ```
 ![](https://angular.io/generated/images/guide/cli-quickstart/my-first-app.png)
+
+## 다음 단계는 무엇입니까?
+
+"Hello World" 앱에서 기대할 수 있는 모든것을 다룹니다.
+
+[Tour of Heroes 튜토리얼](https://github.com/seongdohee/TIL/wiki/angular.io-::-Tutorial)과 Angular로 구축할 수 있는 앱을 제작할 준비가 되었습니다.
+
+아니면 새로운 프로젝트 파일에 대해 더 알기 위해 조금 더 오래 머무를 수 있습니다.
+
+## Project file
+
