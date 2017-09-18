@@ -90,3 +90,7 @@ h1 {
 
 ## Project file
 
+[Angular Cli](https://cli.angular.io/) 프로젝트는 빠른 테스트와 대규모 솔루션의 기초가 됩니다.
+
+먼저, `README.md` 파일을 확인하십시오. CLI 명령어를 어떻게 사용해야 하는지에 대한 기본 정보를 가지고 있습니다. 
+[Angular Cli](https://cli.angular.io/)가 작동하는 방식에 대해 더 알고 싶다면 [Angular CLI repository](https://github.com/angular/angular-cli)와 [Wiki](https://github.com/angular/angular-cli/wiki) 페이지를 방문하십시오.
