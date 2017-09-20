@@ -8,4 +8,6 @@ Tour of Heroes 앱은 Angular 핵심 기본 사항을 다룹니다. 히어로 �
 
 # 무엇을 만들까요?
 
+다음 이미지는 이 튜토리얼의 대시보드 보기 아이디어 도표입니다.
+
 ![](https://angular.io/generated/images/guide/toh/heroes-dashboard-1.png)
