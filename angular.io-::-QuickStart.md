@@ -131,4 +131,4 @@ src
 |파일명| 설명 |
 |----|-----|
 |`app/app.component.{ts,html,css,spec.ts}`|앱 컴포넌트를 HTML 템플릿, CSS 스타일 시트 및 단위 테스트로 정의합니다. 앱이 발전함에 따라 재사용 가능한 컴포넌트로 이루어진 트리의 루트 컴포넌트 입니다.|
-|`app/app.module.ts`|Defines AppModule, the root module that tells Angular how to assemble the application. Right now it declares only the AppComponent. Soon there will be more components to declare.|
+|`app/app.module.ts`|Angular가 어떻게 앱을 조립하는지 알려주는 루트 모듈인 `AppModule`을 정의합니다. 지금은 `AppComponent`만 정의합니다. 곧 더 많은 컴포넌트들이 선언될 것입니다.|
