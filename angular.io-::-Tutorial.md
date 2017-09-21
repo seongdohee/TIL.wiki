@@ -8,6 +8,11 @@ Tour of Heroes 앱은 Angular 핵심 기본 사항을 다룹니다. 히어로 �
 
 # 무엇을 만들까요?
 
-다음 이미지는 이 튜토리얼의 대시보드 보기 아이디어 도표입니다.
+다음은 가장 히어로다운 히어로를 보여주는 대시보드가 시작 화면인 이 튜토리얼의 아이디어 도표입니다.
 
 ![](https://angular.io/generated/images/guide/toh/heroes-dashboard-1.png)
+
+대시보드 화면 위의 두 링크(Dashboard, Heroes 버튼)를 클릭하여 대시보드와 히어로를 탐색할 수 있습니다.
+
+대시보드의 "Magneta" 히어로를 클릭하면, 라우터가 이 히어로의 이름을 변경할 수 있는 "Hero Details" 화면으로 이동합니다.
+![](https://angular.io/generated/images/guide/toh/hero-details-1.png)
