@@ -34,4 +34,4 @@ Tour of Heroes 앱은 Angular 핵심 기본 사항을 다룹니다. 히어로 �
 
 이 튜토리얼을 따라 Angular의 핵심 기본 사항에 익숙해집니다.
 
-이제 간단한 [hero editor]()구축을 시작하십시오.
+이제 간단한 [hero editor](https://github.com/seongdohee/TIL/wiki/angular.io-::-The-Hero-Editor)구축을 시작하십시오.
