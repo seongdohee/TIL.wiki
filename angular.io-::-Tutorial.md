@@ -19,3 +19,5 @@ Tour of Heroes 앱은 Angular 핵심 기본 사항을 다룹니다. 히어로 �
 ![](https://angular.io/generated/images/guide/toh/hero-details-1.png)
 
 뒤로가기 버튼을 클릭하면 다시 대시보드 화면으로 돌아갑니다. 상단의 링크는 메인 화면들 중 하나로 안내합니다. "Heroes"를 클릭하면 화면에 히어로 마스터 목록이 표시됩니다.
+
+![](https://angular.io/generated/images/guide/toh/heroes-list-2.png)
