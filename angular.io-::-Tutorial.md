@@ -27,3 +27,7 @@ Tour of Heroes 앱은 Angular 핵심 기본 사항을 다룹니다. 히어로 �
 
 이 앱이 작동중인 모습은 다음과 같습니다.  
 ![](https://angular.io/generated/images/guide/toh/toh-anim.gif)
+
+## 다음 장에서는?
+
+히어로 앱을 단계별로 제작합니다. 각 단계는 
