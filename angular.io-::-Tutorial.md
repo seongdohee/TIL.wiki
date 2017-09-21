@@ -15,4 +15,7 @@ Tour of Heroes 앱은 Angular 핵심 기본 사항을 다룹니다. 히어로 �
 대시보드 화면 위의 두 링크(Dashboard, Heroes 버튼)를 클릭하여 대시보드와 히어로를 탐색할 수 있습니다.
 
 대시보드의 "Magneta" 히어로를 클릭하면, 라우터가 이 히어로의 이름을 변경할 수 있는 "Hero Details" 화면으로 이동합니다.  
+
 ![](https://angular.io/generated/images/guide/toh/hero-details-1.png)
+
+뒤로가기 버튼을 클릭하면 다시 대시보드 화면으로 돌아갑니다. 상단의 링크는 메인 화면들 중 하나로 안내합니다. "Heroes"를 클릭하면 화면에 히어로 마스터 목록이 표시됩니다.
