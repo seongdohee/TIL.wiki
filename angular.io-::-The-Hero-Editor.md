@@ -44,3 +44,7 @@ export class AppComponent {
 }
 ```
 이제 @Component 어노테이션
+```javascript
+/* app.component.ts (@Component) */
+template: `<h1>{{title}}</h1><h2>{{hero}} details!</h2>`
+```
