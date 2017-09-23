@@ -21,3 +21,4 @@ angular-tour-of-heroes
 ├ node_modules ...
 └ package.json
 ```
+이 페이지를 완료하면 이 앱은 [live example](https://embed.plnkr.co/?show=preview) / [download example](https://angular.io/generated/zips/toh-pt1/toh-pt1.zip) 처럼 보일 것입니다.
