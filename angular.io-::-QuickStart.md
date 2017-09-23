@@ -138,6 +138,9 @@ src
 |`tsconfig.{app\|spec}.json`| Angular 앱(`tsconfig.app.json`) 및 단위 테스트(`tsconfig.spec.json`)에 대한 TypeScript 컴파일러 환경설정 입니다.|
 
 ### *root* 폴더
+
+**src**폴더는 프로젝트의 root 폴더에 있는 항목 중 하나입니다. 다른 파일들은 앱의 빌드, 테스트, 유지 보수, 문서화 및 배포를 돕습니다. 이 파일들은 root 폴더의 src 옆에 있습니다.
+
 ```
 my-app
 │
