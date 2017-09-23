@@ -53,3 +53,5 @@ export class AppComponent {
 
 template: `<h1>{{title}}</h1><h2>{{hero}} details!</h2>`
 ```
+
+브라우저가 새로고침 되고, 제목과 히어로 이름이 표시됩니다.
