@@ -134,3 +134,5 @@ src
 |`main.ts`|앱의 최초 진입 지점(main entry point) 입니다. [JIT compiler](https://angular.io/guide/glossary#jit) 컴파일러로 앱을 컴파일하고 앱의 루트 모듈(`AppModule`)을 bootstrap하여 브라우저에서 실행합니다. 또한 코드를 변경하지 않고 `ng build` 또는 `ng build` 또는 `ng serve`에 명령어에 `--aot` 옵션을 전달하여 [AOT compiler](https://angular.io/guide/glossary#ahead-of-time-aot-compilation)를 사용할 수 있습니다.|
 |`polyfills.ts`|브라우저마다 웹 펴준에 대한 지원 수준이 다릅니다. Polyfills는 이러한 차이를 표준화 하는데 도움이 됩니다. `core-js`와 `zone.js`로 꽤 안전하게 표준화 하였지만, 자세한 내용은 [Browser Support guide](https://angular.io/guide/browser-support)를 확인하십시오.|
 |`styles.css`|전역 style이 여기에 있습니다. 대부분의 경우 유지 관리를 위해 컴포넌트에만 적용되는 style을 사용하고자 하지만, 모든 앱에 영향을 미치는 style은 이곳에 위치해야합니다. |
+|`test.ts`|단위 테스트의 최초 진입 지점(main entry point) 입니다. 익숙하지 않은 사용자 정의 환경설정이 있지만, 편집할 필요는 없습니다.|
+|`tsconfig.{app|spec}.json`|Angular 앱(`tsconfig.app.json`) 및 단위 테스트(`tsconfig.spec.json`)에 대한 `TypeScript` 컴파일러 환경설정 입니다.|
