@@ -56,5 +56,5 @@ template: `<h1>{{title}}</h1><h2>{{hero}} details!</h2>`
 
 브라우저가 새로고침 되고, 제목과 히어로 이름이 표시됩니다.
 
-중괄호 두개(`{{ }}`)는 Angular의 보간법 입니다. 이 보간법은 HTML 헤더 태그 안에 컴포넌트의 제목 및 영웅 프로퍼티 값을 문자열로 표시합니다.
+중괄호 두개(`{{ }}`)는 Angular의 보간법 입니다. 이 보간법은 HTML 헤더 태그 안에 컴포넌트의 제목 및 히어로 프로퍼티 값을 문자열로 표시합니다.
 > 보간에 대한 자세한 내용은 [Displaying Data](https://angular.io/guide/displaying-data)를 참조하십시오.
