@@ -36,19 +36,20 @@ npm start
 ### 히어로 표시하기
 
 `AppComponent`에 두 개의 프로퍼티를 추가합니다. 앱 이름의 title 프로퍼티와 히어로 속성인 "Windstorm"이라는 프로퍼티 입니다.
-```
-app.component.ts (AppComponent class)
-```
-```javascript
+
+```javascript 
+/* app.component.ts (AppComponent class) */
+
 export class AppComponent {
   title = 'Tour of Heroes';
   hero = 'Windstorm';
 }
 ```
+
 이제 @Component 어노테이션
-```
-app.component.ts (@Component)
-```
+
 ```javascript
+/* app.component.ts (@Component) */
+
 template: `<h1>{{title}}</h1><h2>{{hero}} details!</h2>`
 ```
