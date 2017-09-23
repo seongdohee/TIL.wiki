@@ -131,4 +131,5 @@ src
 |`environments/*`|이 폴더에는 각 대상 환경에 대한 구성 변수를 내보내는 파일이 있으며, 앱에서 사용합니다. 이 파일은 앱을 빌드 할 때 즉시 바뀝니다. You might use a different API endpoint for development than you do for production or maybe different analytics tokens. 일부 mock 서비스를 사용할 수도 있습니다. 어느 방법이든, CLI는 당신을 도울것입니다.|
 |`favicon.ico`|모든 사이트는 북마크바에서 눈에 띄고싶어 합니다. 아주 독특한 Angular 아이콘으로 시작하십시오.|
 |`index.html`|사이트를 방문할 때 제공되는 기본 HTML 페이지입니다. 대부분의 경우, 편집할 필요가 없습니다. 앱을 빌드할 때 CLI가 자동으로 `JS`와 `CSS` 파일을 추가하므로 \<script\>, \<link\> 태그를 추가할 필요가 없습니다.|
-|`main.ts`|앱의 최초 진입 지점(main entry point) 입니다. [JIT compiler](https://angular.io/guide/glossary#jit) 컴파일러로 앱을 컴파일하고 앱의 루트 모듈(`AppModule`)을 bootstrap하여 브라우저에서 실행합니다. 또한 코드를 변경하지 않고 `ng build` 또는`ng build` 또는 `ng serve`에 명령어에 `--aot` 옵션을 전달하여 [AOT compiler](https://angular.io/guide/glossary#ahead-of-time-aot-compilation)를 사용할 수 있습니다. |
+|`main.ts`|앱의 최초 진입 지점(main entry point) 입니다. [JIT compiler](https://angular.io/guide/glossary#jit) 컴파일러로 앱을 컴파일하고 앱의 루트 모듈(`AppModule`)을 bootstrap하여 브라우저에서 실행합니다. 또한 코드를 변경하지 않고 `ng build` 또는 `ng build` 또는 `ng serve`에 명령어에 `--aot` 옵션을 전달하여 [AOT compiler](https://angular.io/guide/glossary#ahead-of-time-aot-compilation)를 사용할 수 있습니다.|
+|`polyfills.ts`|브라우저마다 웹 펴준에 대한 지원 수준이 다릅니다. Polyfills는 이러한 차이를 표준화 하는데 도움이 됩니다. `core-js`와 `zone.js`로 꽤 안전하게 표준화 하였지만, 자세한 내용은 [Browser Support guide](https://angular.io/guide/browser-support)를 확인하십시오.|
