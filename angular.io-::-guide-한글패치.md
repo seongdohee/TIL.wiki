@@ -11,7 +11,7 @@
 
 ### [#](https://github.com/seongdohee/TIL/wiki/angular.io-::-Tutorial) Tutorial
 1. [소개](https://github.com/seongdohee/TIL/wiki/angular.io-::-Tutorial)
-2. 히어로 편집기
+2. [히어로 편집기](https://github.com/seongdohee/TIL/wiki/angular.io-::-The-Hero-Editor)
 3. 상세
 4. 복합적인 component
 5. Service
