@@ -138,3 +138,22 @@ src
 |`tsconfig.{app\|spec}.json`| Angular 앱(`tsconfig.app.json`) 및 단위 테스트(`tsconfig.spec.json`)에 대한 TypeScript 컴파일러 환경설정 입니다.|
 
 ### *root* 폴더
+```
+my-app
+│
+├ e2e
+│ ├ app.e2e-spec.ts
+│ ├ app.po.ts
+│ └ tsconfig.e2e.json
+│
+├ node_modules/...
+├ src/...
+├ .angular-cli.json
+├ .editorconfig
+├ .gitignore
+├ karma.conf.js
+├ package.json
+├ protractor.conf.js
+├ README.md
+├ tsconfig.json
+└ tslint.json
