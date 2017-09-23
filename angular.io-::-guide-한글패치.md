@@ -10,7 +10,7 @@
 6. 프로젝트 파일 살펴보기
 
 ### [#](https://github.com/seongdohee/TIL/wiki/angular.io-::-Tutorial) Tutorial
-1. 소개
+1. [#](https://github.com/seongdohee/TIL/wiki/angular.io-::-Tutorial)소개
 2. 히어로 편집기
 3. 상세
 4. 복합적인 component
