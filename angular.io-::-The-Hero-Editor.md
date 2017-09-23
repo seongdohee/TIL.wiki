@@ -43,3 +43,4 @@ export class AppComponent {
   hero = 'Windstorm';
 }
 ```
+이제 @Component 어노테이션
