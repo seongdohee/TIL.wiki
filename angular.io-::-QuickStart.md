@@ -169,3 +169,6 @@ my-app
 |`.angular-cli.json`| Angular CLI의 환경설정 입니다. 몇 가지 기본값을 설정하고 프로젝트가 빌드 될 때 포함될 파일을 구성할 수 있습니다.|
 |`.editorconfig`|프로젝트를 사용하는 모든 사람이 동일한 에디터 환경을 가지기 위한 간단한 환경설정입니다. 대부분의 에디터는 `.editorconfig`을 지원합니다. 더 자세한 사항은 [http://editorconfig.org](http://editorconfig.org)을 참고하십시오.|
 |`.gitignore`|자동으로 생성된 파일들이 커밋되지 않도록 확인하는 Git 환경설정 입니다.|
+|`karma.conf.js`|`ng test`를 실행할 때 사용하는 [Karma test runner](https://karma-runner.github.io/) 단위 테스트 환경설정입니다.|
+|`package.json`|프로젝트가 사용하는 서드파티 패키지가 나열된 npm 환경설정입니다. 여기에 [사용자 정의 스크립트](https://docs.npmjs.com/misc/scripts)를 추가할 수도 있습니다.|
+|`protractor.conf.js`|[Protractor](http://www.protractortest.org/#/)의 e2e 테스트 환경설정으로, `ng e2e` 실행 시 사용됩니다.| 
