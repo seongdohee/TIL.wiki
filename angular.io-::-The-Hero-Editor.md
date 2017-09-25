@@ -73,3 +73,4 @@ export class Hero {
   name: string;
 }
 ```
+`AppComponent ` 클래스에서 히어로 프로퍼티를 Hero 타입으로 리펙토링 한 다음, id를 1, 이름을 Windstorm으로 초기화합니다.
