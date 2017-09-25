@@ -166,4 +166,5 @@ my-app
 |----|-----|
 |`e2e/`|`e2e` 테스트들이 있습니다. `e2e` 테스트는 실제로 별개의 앱이므로, `src/` 하위에 있으면 안됩니다. 그래서 `tsconfig.e2e.json`을 가지고 있습니다.|
 |`node_modules/`| `Node.js`는 이 폴더를 생성하고 `package.json`에 나열된 서드파티 모듈들을 다운받습니다.|
-|`.angular-cli.json`|Angular CLI의 환경설정 입니다. |
+|`.angular-cli.json`| Angular CLI의 환경설정 입니다. 몇 가지 기본값을 설정하고 프로젝트가 빌드 될 때 포함될 파일을 구성할 수 있습니다.|
+|`.editorconfig`|프로젝트를 사용하는 모든 사람이 동일한 에디터 환경을 가지기 위한 간단한 환경설정입니다. 대부분의 에디터는 `.editorconfig`을 지원합니다. 더 자세한 사항은 [http://editorconfig.org](http://editorconfig.org)을 참고하십시오.|
