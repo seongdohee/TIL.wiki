@@ -160,3 +160,8 @@ my-app
 ├ README.md
 ├ tsconfig.json
 └ tslint.json
+```
+
+|파일명| 설명 |
+|----|-----|
+|`e2e/`|`e2e` 테스트들이 있습니다. `e2e` 테스트는 실제로 별개의 앱이므로, `src/` 하위에 있으면 안됩니다. 그래서 `tsconfig.e2e.json`을 가지고 있습니다. |
