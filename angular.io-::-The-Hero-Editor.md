@@ -63,7 +63,7 @@ template: `<h1>{{title}}</h1><h2>{{hero}} details!</h2>`
 
 히어로는 더 많은 프로퍼티들을 필요로 합니다. 히어로를 리터럴 문자열에서 클래스로 변환하십시오.
 
-id, name 프로퍼티를 사용하여 히어로 클래스를 만듭니다. `app.component.ts` 파일 맨 상단의 import문 아래에 다음과 같은 프로퍼티를 추가하십시오.
+id, name 프로퍼티를 사용하여 히어로 클래스를 만듭니다. `app.component.ts` 파일 맨 상단의 import문 바로 아래에 다음과 같은 프로퍼티를 추가하십시오.
 
 ```javascript
 /* src/app/app.component.ts (Hero class) */
