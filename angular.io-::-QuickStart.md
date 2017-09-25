@@ -175,3 +175,6 @@ my-app
 |`README.md`|CLI 명령 정보가 미리 입력된 프로젝트의 기본 설명서입니다. Make sure to enhance it with project documentation so that anyone checking out the repo can build your app!|
 |`tsconfig.json`| TypeScript 컴파일러 환경설정 your IDE to pick up and give you helpful tooling|
 |`tslint.json`|[Codelyzer](http://codelyzer.com/)와 함께 사용하는 [TSLint](https://palantir.github.io/tslint/)의 린팅 환경 설정으로, `ng lint`를 실행할 때 사용됩니다. 린팅은 코드 스타일을 일관되게 유지하는 것에 도움을 줍니다.|
+
+> **다음 단계는?**  
+Angular를 처음 사용하는 경우 [튜토리얼](https://angular.io/tutorial)을 계속 진행하십시오. 이미 Angular CLI 설정을 사용하고 있다면, "Setup" 단계를 건너뛸 수 있습니다.
