@@ -84,3 +84,11 @@ hero: Hero = {
   name: 'Windstorm'
 };
 ```
+
+히어로를 문자열에서 객체로 수정했기 때문에, 히어로 객체의 `name` 프로퍼티를 참조하도록 템플릿 바인딩 부분을 업데이트 하십시오.
+
+```javascript
+/* src/app/app.component.ts */
+
+template: `<h1>{{title}}</h1><h2>{{hero.name}} details!</h2>`
+```
