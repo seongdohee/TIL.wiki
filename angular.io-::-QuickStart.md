@@ -164,4 +164,6 @@ my-app
 
 |파일명| 설명 |
 |----|-----|
-|`e2e/`|`e2e` 테스트들이 있습니다. `e2e` 테스트는 실제로 별개의 앱이므로, `src/` 하위에 있으면 안됩니다. 그래서 `tsconfig.e2e.json`을 가지고 있습니다. |
+|`e2e/`|`e2e` 테스트들이 있습니다. `e2e` 테스트는 실제로 별개의 앱이므로, `src/` 하위에 있으면 안됩니다. 그래서 `tsconfig.e2e.json`을 가지고 있습니다. Inside e2e/ live the end-to-end tests. They shouldn't be inside src/ because e2e tests are really a separate app that just so happens to test your main app. That's also why they have their own tsconfig.e2e.json.|
+|`node_modules/`| `Node.js`는 이 폴더를 생성하고 `package.json`에 나열된 서드파티 모듈들을 다운받습니다.|
+|`.angular-cli.json`|Angular CLI의 환경설정 입니다. |
