@@ -120,7 +120,7 @@ template: `
 
 템플릿에서 히어로 이름을 다음과 같이 리펙토링 합니다.
 
-```javascript
+```HTML
 /* src/app/app.component.ts */
 
 <div>
