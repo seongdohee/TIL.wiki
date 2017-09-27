@@ -95,4 +95,17 @@ template: `<h1>{{title}}</h1><h2>{{hero.name}} details!</h2>`
 
 ### 여러 줄의 템플릿 문자열 HTML 추가하기
 
-모든 영웅의 속성을 표시하려면,
+모든 히어로의 속성을 표시하려면, 히어로의 `id` 프로퍼티를 위한 `<div>` 태그를 추가하고, `name` 프로퍼티를 위한 다른 `<div>` 태그를 추가합니다. 템플릿을 읽을 수 있게 유지하려면, 각 `<div>`를 자체 행(template)에 작성하십시오.
+
+ES2015 및 TypeScript의 템플릿 리터럴 기능으로, 템플릿에 역 따옴표를 사용하여 `<h1>`, `<h2>` 및 `<div>` 요소를 각 행에 배치 할 수 있습니다. 더 자세한 내용은 [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)를 참고하십시오.
+
+```javascript
+/* app.component.ts (AppComponent's template) */
+
+template: `
+  <h1>{{title}}</h1>
+  <h2>{{hero.name}} details!</h2>
+  <div><label>id: </label>{{hero.id}}</div>
+  <div><label>name: </label>{{hero.name}}</div>
+  `
+```
