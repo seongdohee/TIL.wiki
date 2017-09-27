@@ -109,3 +109,5 @@ template: `
   <div><label>name: </label>{{hero.name}}</div>
   `
 ```
+
+### 히어로 이름 편집
