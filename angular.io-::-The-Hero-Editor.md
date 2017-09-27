@@ -116,3 +116,15 @@ template: `
 
 `<input>` 엘리먼트와 `hero.name` 프로퍼티 사이에는 양방향 바인딩이 필요합니다.
 
+#### 양방향 바인딩
+
+템플릿에서 히어로 이름을 다음과 같이 리펙토링 합니다.
+
+```javascript
+/* src/app/app.component.ts */
+
+<div>
+  <label>name: </label>
+  <input [(ngModel)]="hero.name" placeholder="name">
+</div>
+```
