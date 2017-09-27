@@ -1,5 +1,5 @@
-## The Hero Editor
-### 로컬 개발 구성
+# The Hero Editor
+## 로컬 개발 구성
 
 [설치 안내](https://angular.io/guide/setup)에 따라 `angular-tour-of-heroes` 라는 새 프로젝트를 생성합니다.
 파일 구조는 다음과 같습니다.
@@ -23,7 +23,7 @@ angular-tour-of-heroes
 ```
 이 페이지를 완료하면 이 앱은 [live example](https://embed.plnkr.co/?show=preview) / [download example](https://angular.io/generated/zips/toh-pt1/toh-pt1.zip) 처럼 보일 것입니다.
 
-### 앱 컴파일 및 실행
+## 앱 컴파일 및 실행
 
 터미널 창에서 다음 명령을 입력하십시오.
 ```
@@ -33,7 +33,7 @@ npm start
 
 브라우저를 새로고침하거나 재컴파일 하기 위해 잠시 멈추지 않고도 Tour of Heroes를 계속 개발할 수 있습니다.
 
-### 히어로 표시하기
+## 히어로 표시하기
 
 `AppComponent`에 두 개의 프로퍼티를 추가합니다. 앱 이름의 title 프로퍼티와 히어로 속성인 "Windstorm"이라는 프로퍼티 입니다.
 
@@ -59,7 +59,7 @@ template: `<h1>{{title}}</h1><h2>{{hero}} details!</h2>`
 중괄호 두개(`{{ }}`)는 Angular의 보간법 입니다. 이 보간법은 HTML 헤더 태그 안에 컴포넌트의 제목 및 히어로 프로퍼티 값을 문자열로 표시합니다.
 > 보간에 대한 자세한 내용은 [Displaying Data](https://angular.io/guide/displaying-data)를 참조하십시오.
 
-#### 히어로 객체
+### 히어로 객체
 
 히어로는 더 많은 프로퍼티들을 필요로 합니다. 히어로를 리터럴 문자열에서 클래스로 변환하십시오.
 
@@ -93,6 +93,6 @@ hero: Hero = {
 template: `<h1>{{title}}</h1><h2>{{hero.name}} details!</h2>`
 ```
 
-#### 여러 줄의 템플릿 문자열 HTML 추가하기
+### 여러 줄의 템플릿 문자열 HTML 추가하기
 
 모든 영웅의 속성을 표시하려면,
