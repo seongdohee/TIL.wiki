@@ -174,3 +174,36 @@ export class AppModule { }
 - ES2015의 템플릿 리터럴을 사용하여 다중 행 템플릿을 작성, 읽을 수 있게 만들었습니다.
 - [`ngModel`](https://angular.io/api/forms/NgControlStatus) 지시자를 `<input>`엘리먼트에 사용하여 양방향 데이터 바인딩을 추가하였습니다. 이 바인딩은 히어로의 이름을 표시하고 사용자가 수정할 수 있도록 합니다.
 - [`ngModel`](https://angular.io/api/forms/NgControlStatus) 지시자는 `hero.name`가 바인딩된 다른 모든곳에 변경 내용을 전파합니다.
+
+앱은 [live example](https://angular.io/generated/live-examples/toh-pt1/eplnkr.html)/[download example](https://angular.io/generated/zips/toh-pt1/toh-pt1.zip) 처럼 보일 것입니다.
+
+완성된 `app.component.ts`은 다음과 같습니다.
+
+```javascript
+import { Component } from '@angular/core';
+
+export class Hero {
+  id: number;
+  name: string;
+}
+
+@Component({
+  selector: 'my-app',
+  template: `
+    <h1>{{title}}</h1>
+    <h2>{{hero.name}} details!</h2>
+    <div><label>id: </label>{{hero.id}}</div>
+    <div>
+      <label>name: </label>
+      <input [(ngModel)]="hero.name" placeholder="name">
+    </div>
+    `
+})
+export class AppComponent {
+  title = 'Tour of Heroes';
+  hero: Hero = {
+    id: 1,
+    name: 'Windstorm'
+  };
+}
+```
