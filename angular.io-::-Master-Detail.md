@@ -69,3 +69,5 @@ const HEROES: Hero[] = [
 
 heroes = HEROES;
 ```
+`heroes` 타입은 Typescript가 `HEROES` 배열에서 유추할 수 있기 때문에 정의하지 않았습니다.
+> 결국 히어로 이름들은 데이터 서비스로부터 올 것이기 때문에 히어로 데이터는 클래스 구현과 분리되어 있습니다. 
