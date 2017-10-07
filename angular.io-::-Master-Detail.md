@@ -100,3 +100,4 @@ app.component.ts (ngFor)
 <li *ngFor="let hero of heroes">
 ```
 
+> `ngFor`의 (`*`) 접두어는 이 구문의 중요한 부분입니다. 이것은 `<li>` 엘리먼트와 그 하위 엘리먼트가 마스터 템플릿을 구성함을 나타냅니다.  
