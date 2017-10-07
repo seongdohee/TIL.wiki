@@ -60,3 +60,10 @@ const HEROES: Hero[] = [
   { id: 20, name: 'Tornado' }
 ];
 ```
+`HEROES` 배열은 이전 페이지에서 정의한 클래스의`hero` 클래스 타입입니다. 결국 이 앱은 웹 서비스로부터 히어로 목록을 가져올 것이지만, 지금은 mock data의 히어로를 표시할 수 있습니다.
+
+### 히어로 
+바인딩을 위한 public한 프로퍼티를 `AppComponent`에 생성합니다.
+```javascript
+heroes = HEROES;
+```
