@@ -164,3 +164,6 @@ import { AppComponent }  from './app.component';
 })
 export class AppModule { }
 ```
+> [`Forms`](https://angular.io/guide/forms) 가이드의 [`Two-way data binding with ngModel`] [`FormsModule`](https://angular.io/api/forms/FormsModule)에 대한 (https://angular.io/guide/forms#ngModel) 부분과 [`Template Syntax`](https://angular.io/guide/template-syntax) 가이드의 [`Two-way binding with NgModel`] [`ngModule`](https://angular.io/api/core/NgModule)에 대한 (https://angular.io/guide/template-syntax#ngModel) 부분을 자세히 읽어보십시오.
+ 
+브라우저를 새로고침 되면, 앱이 다시 작동해야 합니다. 히어로의 이름을 수정하고 input 엘리먼트 위의 `<h2>`에 변경된 내용을 바로 볼 수 있습니다.
