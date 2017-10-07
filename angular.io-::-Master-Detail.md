@@ -43,10 +43,10 @@ npm start
 ### 히어로 생성
 
 10개의 히어로 배열을 생성합니다.
-
+```
+src/app/app.component.ts (hero array)
+```
 ```javascript
-/* src/app/app.component.ts (hero array) */
-
 const HEROES: Hero[] = [
   { id: 11, name: 'Mr. Nice' },
   { id: 12, name: 'Narco' },
