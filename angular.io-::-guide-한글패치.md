@@ -29,3 +29,12 @@
 8. Routing & Navigation
 9. 테스트
 10. 부록
+
+## # Techniques
+1. 다국어지원
+2. 보안
+3. 설정 & 배포
+4. 버전 업그레이드
+5. Visual Studio 2015 QuickStart
+6. Style Guide
+7. 용어 사전
