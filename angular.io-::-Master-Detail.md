@@ -100,4 +100,4 @@ app.component.ts (ngFor)
 <li *ngFor="let hero of heroes">
 ```
 
-> `ngFor`의 (`*`) 접두어는 이 구문의 중요한 부분입니다. 이것은 `<li>` 엘리먼트와 그 하위 엘리먼트가 마스터 템플릿을 구성함을 나타냅니다.<br/><br/>`ngFor` 지시자는 컴포넌트의 `heros`배열을 루프 돌면서 각 히어로의 템플릿 인스턴스를 렌더링합니다.<br/><br/> `let hero` 코드 부분은 루프 돌 때마다 현재 히어로 아이템을 보유하는 템플릿 입력 변수로 인식합니다. 템플릿 내에서 이 변수를 참조하여 현재 히어로 프로퍼티에 접근할 수 있습니다.
+> `ngFor`의 (`*`) 접두어는 이 구문의 중요한 부분입니다. 이것은 `<li>` 엘리먼트와 그 하위 엘리먼트가 마스터 템플릿을 구성함을 나타냅니다.<br/><br/>`ngFor` 지시자는 컴포넌트의 `heros`배열을 루프 돌면서 각 히어로의 템플릿 인스턴스를 렌더링합니다.<br/><br/> `let hero` 코드 부분은 루프 돌 때마다 현재 히어로 아이템을 보유하는 템플릿 입력 변수로 인식합니다. 템플릿 내에서 이 변수를 참조하여 현재 히어로 프로퍼티에 접근할 수 있습니다.<br/><br/>`ngFor`에 대한 [Displaying Data](https://angular.io/guide/displaying-data)페이지의 [Showing an array property with *ngFor](https://angular.io/guide/displaying-data#ngFor) 부분과 [Template Syntax](https://angular.io/guide/template-syntax) 페이지의 [ngFor](https://angular.io/guide/template-syntax#ngFor)부분을 자세히 읽어보십시오.
