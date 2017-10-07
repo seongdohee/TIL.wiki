@@ -37,9 +37,10 @@ npm start
 
 `AppComponent`에 두 개의 프로퍼티를 추가합니다. 앱 이름의 title 프로퍼티와 히어로 속성인 "Windstorm"이라는 프로퍼티 입니다.
 
+```
+app.component.ts (AppComponent class)
+```
 ```javascript 
-/* app.component.ts (AppComponent class) */
-
 export class AppComponent {
   title = 'Tour of Heroes';
   hero = 'Windstorm';
@@ -48,9 +49,10 @@ export class AppComponent {
 
 이제 @Component 어노테이션
 
+```
+app.component.ts (@Component)
+```
 ```javascript
-/* app.component.ts (@Component) */
-
 template: `<h1>{{title}}</h1><h2>{{hero}} details!</h2>`
 ```
 
@@ -65,9 +67,10 @@ template: `<h1>{{title}}</h1><h2>{{hero}} details!</h2>`
 
 id, name 프로퍼티를 사용하여 히어로 클래스를 만듭니다. `app.component.ts` 파일 맨 상단의 import문 바로 아래에 다음과 같은 프로퍼티를 추가하십시오.
 
+```
+src/app/app.component.ts (Hero class) 
+```
 ```javascript
-/* src/app/app.component.ts (Hero class) */
-
 export class Hero {
   id: number;
   name: string;
@@ -76,9 +79,9 @@ export class Hero {
 
 `AppComponent ` 클래스에서 히어로 프로퍼티를 Hero 타입으로 리펙토링 한 다음, id를 1, 이름을 Windstorm으로 초기화합니다.
 
+```
+```
 ```javascript
-/* src/app/app.component.ts (hero property) */
-
 hero: Hero = {
   id: 1,
   name: 'Windstorm'
