@@ -143,6 +143,9 @@ template: `
 업데이트된 `AppModule`은 다음과 같습니다.
 
 ```javascript
+
+/* app.module.ts (FormsModule import) */
+
 import { NgModule }      from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { FormsModule }   from '@angular/forms'; // <-- NgModel lives here
