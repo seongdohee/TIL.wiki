@@ -74,3 +74,15 @@ heroes = HEROES;
 > 궁극적으로 히어로의 이름 데이터는 데이터 서비스로부터 올 것이기 때문에 히어로 데이터는 클래스 구현과 분리되어 있습니다.
 
 ### 템플릿에 히어로 이름 표시
+
+정렬되지 않은 목록에 히어로의 이름을 표시하려면, 제목과 히어로 상세 정보 사이에 다음 HTML 코드를 삽입하십시오.
+```html
+<!-- app.component.ts (heroes template) -->
+
+<h2>My Heroes</h2>
+<ul class="heroes">
+  <li>
+    <!-- each hero goes here -->
+  </li>
+</ul>
+```
