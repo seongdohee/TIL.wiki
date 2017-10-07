@@ -129,8 +129,8 @@ template: `
 </div>
 ```
 
-`[(<a>ngModel</a>)]` 은 `hero.name` 프로퍼티를 input 엘리먼트에 바인딩하는 Angular 구문입니다. 데이터는 프로퍼티로부터 input 엘리먼트로, input 엘리먼트로부터 프로퍼티로 양방향으로 흐릅니다.
+`[(ngModel)]` 은 `hero.name` 프로퍼티를 input 엘리먼트에 바인딩하는 Angular 구문입니다. 데이터는 프로퍼티로부터 input 엘리먼트로, input 엘리먼트로부터 프로퍼티로 양방향으로 흐릅니다.
 
 유감스럽게도, 이와 같은 소스 변경 이후에 앱이 즉시 중단됩니다. 브라우저 콘솔을 살펴보면, "`ngModel` ... isn't a known property of `input`." 라는 경고 메세지를 확인할 수 있습니다.
 
-`NgModel`은 유효한 Angular 지시문이지만, 기본값으로 사용할 수 없습니다. 선택적으로 `FormsModule`에 속합니다. 해당 모듈을 사용하도록 사전 동의 해야합니다.
+`[NgModel](https://angular.io/api/forms/NgModel)`은 유효한 Angular 지시문이지만, 기본값으로 사용할 수 없습니다. 선택적으로 `FormsModule`에 속합니다. 해당 모듈을 사용하도록 사전 동의 해야합니다.
