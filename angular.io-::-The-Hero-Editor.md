@@ -137,3 +137,5 @@ template: `
 
 
 ### *FormsModule* 불러오기
+
+`app.module.ts` 파일을 열고 `@angular/forms` 라이브러리로부터 [`FormsModule`](https://angular.io/api/forms/FormsModule)을 import 합니다.
