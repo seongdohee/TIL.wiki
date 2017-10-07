@@ -64,9 +64,10 @@ const HEROES: Hero[] = [
 
 ### 히어로 노출
 바인딩을 위한 public한 프로퍼티를 `AppComponent`에 생성합니다.
+```
+app.component.ts (hero array property)
+```
 ```javascript
-/* app.component.ts (hero array property) */
-
 heroes = HEROES;
 ```
 `heroes`의 타입은 Typescript가 `HEROES` 배열에서 유추할 수 있기 때문에 정의하지 않았습니다.
