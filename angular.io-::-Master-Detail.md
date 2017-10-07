@@ -62,7 +62,7 @@ const HEROES: Hero[] = [
 ```
 `HEROES` 배열은 이전 페이지에서 정의한 클래스의`hero` 클래스 타입입니다. 결국 이 앱은 웹 서비스로부터 히어로 목록을 가져올 것이지만, 지금은 mock data의 히어로를 표시할 수 있습니다.
 
-### 히어로 
+### 히어로 노출
 바인딩을 위한 public한 프로퍼티를 `AppComponent`에 생성합니다.
 ```javascript
 /* app.component.ts (hero array property) */
@@ -72,3 +72,4 @@ heroes = HEROES;
 `heroes` 타입은 Typescript가 `HEROES` 배열에서 유추할 수 있기 때문에 정의하지 않았습니다.
 > 궁극적으로 히어로의 이름 데이터는 데이터 서비스로부터 올 것이기 때문에 히어로 데이터는 클래스 구현과 분리되어 있습니다.
 
+### 템플릿에 히어로 이름 표시
