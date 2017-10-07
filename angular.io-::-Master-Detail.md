@@ -90,3 +90,13 @@ app.component.ts (heroes template)
 ```
 ### ngFor를 사용한 히어로 목록 나열
 
+목표는 템플릿에 컴포넌트의 히어로 배열을 바인딩하고, 반복하여 개별적으로 표시하는 것입니다.
+
+`*ngFor` 내장 지시자를 추가하여 `<li>` 태그를 수정하십시오. 
+```
+app.component.ts (ngFor)
+```
+```html
+<li *ngFor="let hero of heroes">
+```
+
