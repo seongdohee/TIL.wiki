@@ -1,5 +1,5 @@
 영알못이 번역하는 [angular.io](https://angular.io/guide/)이므로 오역이 넘칩니다.....참고하지 말아주세요. 개인공부용!!  
-머리의 `#`을 클릭하면 해당 페이지로 이동합니다.
+머리의 `#`을 클릭하면 해당 페이지로 이동합니다. 링크가 없는 것은 작성중으로, 확인할 수 없습니다.
 
 ### [#](https://github.com/seongdohee/TIL/wiki/angular.io-::-QuickStart) QuickStart
 1. Step1. 개발환경 설정
@@ -17,3 +17,15 @@
 5. Service
 6. Routing
 7. HTTP
+
+### # Fundamentals
+1. 구성
+2. 템플릿 & 데이터 바인딩
+3. Forms
+4. Bootstrapping
+5. NgModules
+6. 의존성 주입
+7. HttpClient
+8. Routing & Navigation
+9. 테스트
+10. 부록
