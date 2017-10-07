@@ -122,7 +122,7 @@ app.component.ts (ngFor template)
 ```
 src/app/app.component.ts (styles)
 ```
-```
+```javascript
 styles: [`
   .selected {
     background-color: #CFD8DC !important;
