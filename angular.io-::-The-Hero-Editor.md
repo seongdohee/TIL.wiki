@@ -138,4 +138,26 @@ template: `
 
 ### *FormsModule* 불러오기
 
-`app.module.ts` 파일을 열고 `@angular/forms` 라이브러리로부터 [`FormsModule`](https://angular.io/api/forms/FormsModule)을 import 합니다.
+`app.module.ts` 파일을 열고 `@angular/forms` 라이브러리로부터 [`FormsModule`](https://angular.io/api/forms/FormsModule)을 import 합니다. 그런 다음 [`@NgModule`](https://angular.io/api/core/NgModule) 메타데이터의 `improts` 배열에 [`FormsModule`](https://angular.io/api/forms/FormsModule)을 추가합니다. 이 배열에는 앱이 사용하는 외부 모듈이 들어있습니다.
+
+업데이트된 `AppModule`은 다음과 같습니다.
+
+```javascript
+import { NgModule }      from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+import { FormsModule }   from '@angular/forms'; // <-- NgModel lives here
+
+import { AppComponent }  from './app.component';
+
+@NgModule({
+  imports: [
+    BrowserModule,
+    FormsModule // <-- import the FormsModule before binding with [(ngModel)]
+  ],
+  declarations: [
+    AppComponent
+  ],
+  bootstrap: [ AppComponent ]
+})
+export class AppModule { }
+```
