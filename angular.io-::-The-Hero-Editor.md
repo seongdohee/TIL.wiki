@@ -164,6 +164,13 @@ import { AppComponent }  from './app.component';
 })
 export class AppModule { }
 ```
-> [`Forms`](https://angular.io/guide/forms) 가이드의 [`FormsModule`](https://angular.io/api/forms/FormsModule)에 대한 [`Two-way data binding with ngModel`](https://angular.io/guide/forms#ngModel) 부분과 [`Template Syntax`](https://angular.io/guide/template-syntax) 가이드의 [`ngModule`](https://angular.io/api/core/NgModule)에 대한 [`Two-way binding with NgModel`](https://angular.io/guide/template-syntax#ngModel) 부분을 자세히 읽어보십시오.
+> [`Forms`](https://angular.io/guide/forms) 가이드의 [`FormsModule`](https://angular.io/api/forms/FormsModule)에 대한 [`Two-way data binding with ngModel`](https://angular.io/guide/forms#ngModel) 부분과 [`Template Syntax`](https://angular.io/guide/template-syntax) 가이드의 [`ngModel`](https://angular.io/api/forms/NgControlStatus)에 대한 [`Two-way binding with NgModel`](https://angular.io/guide/template-syntax#ngModel) 부분을 자세히 읽어보십시오.
  
 브라우저를 새로고침 되면, 앱이 다시 작동해야 합니다. 히어로의 이름을 수정하고 input 엘리먼트 위의 `<h2>`에 변경된 내용을 바로 볼 수 있습니다.
+
+## 요약
+
+- Tour of Heroes 앱은 `Hero` 객체의 프로퍼티들과 앱의 타이틀을 표시하는 이중 중괄호 보간법(단방향 데이터 바인딩 타입)을 사용합니다.
+- ES2015의 템플릿 리터럴을 사용하여 다중 행 템플릿을 작성, 읽을 수 있게 만들었습니다.
+- [`ngModel`](https://angular.io/api/forms/NgControlStatus) 지시자를 `<input>`엘리먼트에 사용하여 양방향 데이터 바인딩을 추가하였습니다. 이 바인딩은 히어로의 이름을 표시하고 사용자가 수정할 수 있도록 합니다.
+- [`ngModel`](https://angular.io/api/forms/NgControlStatus) 지시자는 `hero.name`가 바인딩된 다른 모든곳에 변경 내용을 전파합니다.
