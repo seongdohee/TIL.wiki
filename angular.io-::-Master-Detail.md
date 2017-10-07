@@ -35,3 +35,28 @@ npm start
 이 명령어는 `watch mode`에서 TypeScript 컴파일러를 실행하고 코드가 변경되면 자동으로 재컴파일합니다. 동시에, 앱을 실행하고 브라우저를 새로고침합니다.
 
 브라우저를 새로고침하거나 재컴파일 하기 위해 잠시 멈추지 않고도 Tour of Heroes를 계속 개발할 수 있습니다.
+
+## 히어로 목록 표시하기
+
+히어로 목록을 표시하려면, 템플릿에 히어로들을 추가하십시오.
+
+### 히어로 생성
+
+10개의 히어로 배열을 생성합니다.
+
+```javascript
+/* src/app/app.component.ts (hero array) */
+
+const HEROES: Hero[] = [
+  { id: 11, name: 'Mr. Nice' },
+  { id: 12, name: 'Narco' },
+  { id: 13, name: 'Bombasto' },
+  { id: 14, name: 'Celeritas' },
+  { id: 15, name: 'Magneta' },
+  { id: 16, name: 'RubberMan' },
+  { id: 17, name: 'Dynama' },
+  { id: 18, name: 'Dr IQ' },
+  { id: 19, name: 'Magma' },
+  { id: 20, name: 'Tornado' }
+];
+```
