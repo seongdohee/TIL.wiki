@@ -36,5 +36,5 @@
 3. 설정 & 배포
 4. 버전 업그레이드
 5. Visual Studio 2015 QuickStart
-6. Style Guide
+6. Style Guide (기본 권장 사항)
 7. 용어 사전
