@@ -65,5 +65,7 @@ const HEROES: Hero[] = [
 ### 히어로 
 바인딩을 위한 public한 프로퍼티를 `AppComponent`에 생성합니다.
 ```javascript
+/* app.component.ts (hero array property) */
+
 heroes = HEROES;
 ```
