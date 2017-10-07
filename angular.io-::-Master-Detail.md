@@ -88,3 +88,5 @@ app.component.ts (heroes template)
   </li>
 </ul>
 ```
+### ngFor를 사용한 히어로 목록 나열
+
