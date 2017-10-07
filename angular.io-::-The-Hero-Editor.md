@@ -80,6 +80,7 @@ export class Hero {
 `AppComponent ` 클래스에서 히어로 프로퍼티를 Hero 타입으로 리펙토링 한 다음, id를 1, 이름을 Windstorm으로 초기화합니다.
 
 ```
+src/app/app.component.ts (hero property)
 ```
 ```javascript
 hero: Hero = {
@@ -90,9 +91,10 @@ hero: Hero = {
 
 히어로를 문자열에서 객체로 수정했으므로, 히어로 객체의 `name` 프로퍼티를 참조하도록 템플릿 바인딩 부분을 업데이트 하십시오.
 
+```
+src/app/app.component.ts
+```
 ```javascript
-/* src/app/app.component.ts */
-
 template: `<h1>{{title}}</h1><h2>{{hero.name}} details!</h2>`
 ```
 
@@ -102,9 +104,10 @@ template: `<h1>{{title}}</h1><h2>{{hero.name}} details!</h2>`
 
 ES2015 및 TypeScript의 템플릿 리터럴 기능으로, 템플릿에 역 따옴표를 사용하여 `<h1>`, `<h2>` 및 `<div>` 요소를 각 행에 배치 할 수 있습니다. 더 자세한 내용은 [Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)를 참고하십시오.
 
+```
+app.component.ts (AppComponent's template)
+```
 ```javascript
-/* app.component.ts (AppComponent's template) */
-
 template: `
   <h1>{{title}}</h1>
   <h2>{{hero.name}} details!</h2>
@@ -123,9 +126,10 @@ template: `
 
 템플릿에서 히어로 이름을 다음과 같이 리펙토링 합니다.
 
+```
+src/app/app.component.ts
+```
 ```HTML
-/* src/app/app.component.ts */
-
 <div>
   <label>name: </label>
   <input [(ngModel)]="hero.name" placeholder="name">
@@ -145,10 +149,10 @@ template: `
 
 업데이트된 `AppModule`은 다음과 같습니다.
 
+```
+app.module.ts (FormsModule import)
+```
 ```javascript
-
-/* app.module.ts (FormsModule import) */
-
 import { NgModule }      from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { FormsModule }   from '@angular/forms'; // <-- NgModel lives here
