@@ -26,4 +26,8 @@ angular-tour-of-heroes
 └ package.json
 ```
 
-## 
+## 앱 컴파일 및 실행
+다음 명령어를 실행하십시오.
+```
+npm start
+```
