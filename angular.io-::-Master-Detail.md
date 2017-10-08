@@ -198,7 +198,7 @@ src/app/app.component.ts (styled heroes)
 
 다음으로 클릭 이벤트에 바인드된 `selectedHero` 프로퍼티를 통해 master와 detail을 연결할 것입니다.
 
-### 클릭 이벤트 핸들링
+#### 클릭 이벤트 핸들링
 
 다음과 같이 `<li>`에 클릭 이벤트를 바인딩합니다.
 ```
