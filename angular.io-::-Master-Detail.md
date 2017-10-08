@@ -236,6 +236,21 @@ onSelect(hero: Hero): void {
 
 템플릿은 여전히 이전 `hero` 프로퍼티를 참조하고 있습니다. 다음과 같이 새 `selectedHero` 프로퍼티에 바인딩 하십시오.
 ```
+app.component.ts (template excerpt)
 ```
 ```html
+<h2>{{selectedHero.name}} details!</h2>
+<div><label>id: </label>{{selectedHero.id}}</div>
+<div>
+    <label>name: </label>
+    <input [(ngModel)]="selectedHero.name" placeholder="name"/>
+</div>
 ```
+
+#### ngif로 빈 상세 정보 감추기
+
+앱 초기 로드 시, `selectedHero`는 정의되지 않았습니다. 사용자가 히어로의 이름을 클릭할 때, 선택된 히어로의 값이 초기화됩니다. Angular는 정의되지 않은 `selectedHero`를 표시할 수 없으며 브라우저 콘솔을 살펴보면 다음과 같은 에러를 확인할 수 있습니다.
+```
+EXCEPTION: TypeError: Cannot read property 'name' of undefined in [null]
+```
+
