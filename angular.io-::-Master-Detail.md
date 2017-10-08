@@ -194,4 +194,18 @@ src/app/app.component.ts (styled heroes)
 
 ### 히어로 선택
 
-이제 앱은 히어로 목록 뿐만 아니라, 단일 히어로의 세부 정보를 표시합니다. 그러나 목록과 세부 정보는 연결되어 있지 않습니다. 사용자가 목록에서 히어로를 선택할 때, 선택한 히어로가 세부 정보에 나타나야 합니다. 이 UI 패턴을 "master/detail" 이라고 합니다. 이 경우에는, *master*는 히어로 목록이고, detail은 선택된 히어로 입니다.
+이제 앱은 히어로 목록 뿐만 아니라, 단일 히어로의 세부 정보를 표시합니다. 그러나 목록과 세부 정보는 연결되어 있지 않습니다. 사용자가 목록에서 히어로를 선택할 때, 선택한 히어로가 세부 정보에 나타나야 합니다. 이 UI 패턴을 "master/detail" 이라고 합니다. 이 경우에는, *master*는 히어로 목록이고, *detail*은 선택된 히어로 입니다.
+
+다음으로 클릭 이벤트에 바인드된 `selectedHero` 프로퍼티를 통해 master와 detail을 연결할 것입니다.
+
+### 클릭 이벤트 핸들링
+
+다음과 같이 `<li>`에 클릭 이벤트를 바인딩합니다.
+```
+app.component.ts (template excerpt)
+```
+```javascript
+<li *ngFor="let hero of heroes" (click)="onSelect(hero)">
+  ...
+</li>
+``` 
