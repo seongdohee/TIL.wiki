@@ -13,7 +13,7 @@
 1. [소개](https://github.com/seongdohee/TIL/wiki/angular.io-::-Tutorial)
 2. [히어로 편집기](https://github.com/seongdohee/TIL/wiki/angular.io-::-The-Hero-Editor)
 3. [상세](https://github.com/seongdohee/TIL/wiki/angular.io-::-Master-Detail)
-4. 복합적인 component
+4. [다중 컴포넌트](https://github.com/seongdohee/TIL/wiki/angular.io-::-Multiple-Components)
 5. Service
 6. Routing
 7. HTTP
