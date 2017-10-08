@@ -221,3 +221,21 @@ src/app/app.component.ts (selectedHero)
 ```javascript
 selectedHero: Hero;
 ```
+
+사용자가 히어로를 선택하기 전에는 모든 히어로 이름은 선택되지 않은 상태여야 하므로, `hero`와 마찬가지로 `selectedHero`를 초기화 하지 않습니다.
+
+`selectedHero`프로퍼티에 사용자가 클릭한 `hero`를 설정하는 `onSelect()` 메소드를 추가합니다.
+```
+src/app/app.component.ts (onSelect)
+```
+```javascript
+onSelect(hero: Hero): void {
+  this.selectedHero = hero;
+}
+```
+
+템플릿은 여전히 이전 `hero` 프로퍼티를 참조하고 있습니다. 다음과 같이 새 `selectedHero` 프로퍼티에 바인딩 하십시오.
+```
+```
+```html
+```
