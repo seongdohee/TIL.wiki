@@ -178,3 +178,20 @@ styles: [`
 이 styles을 추가하면 파일을 훨씬 오래 사용할 수 있습니다. 이후 튜토리얼에서, style를 별도의 파일로 옮깁니다.
 
 컴포넌트에 styles를 지정하면, 그 styles는 해당 컴포넌트로 범위가 지정됩니다. 이 styles는 오직 `AppComponent`에만 적용되고, 외부 HTML에 영향을 미치지 않습니다.
+
+히어로를 표시하기 위한 템플릿은 다음과 같습니다.
+```
+src/app/app.component.ts (styled heroes)
+```
+```html
+<h2>My Heroes</h2>
+<ul class="heroes">
+  <li *ngFor="let hero of heroes">
+    <span class="badge">{{hero.id}}</span> {{hero.name}}
+  </li>
+</ul>
+```
+
+### 히어로 선택
+
+이제 앱은 히어로 목록 뿐만 아니라, 단일 히어로의 세부 정보를 표시합니다. 그러나 목록과 세부 정보는 연결되어 있지 않습니다. 사용자가 목록에서 히어로를 선택할 때, 선택한 히어로가 세부 정보에 나타나야 합니다. 이 UI 패턴을 "master/detail" 이라고 합니다. 이 경우에는, *master*는 히어로 목록이고, detail은 선택된 히어로 입니다.
