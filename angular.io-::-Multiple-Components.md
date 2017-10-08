@@ -4,4 +4,6 @@
 
 특정 task나 workflow에 각각 중점을 두고 하위 컴포넌트로 분리해야 합니다. 결국 `AppComponent`는 분리된 하위 컴포넌트를 호스팅하는 단순한 껍데기가 될 수 있습니다.
 
-이 페이지에서는 첫번째 단계로 히어로 상세 정보를 별도의 재사용 가능한 컴포넌트로 분리합니다. 이 페이지를 완료했을 때,
+이 페이지에서는 첫번째 단계로 히어로 상세 정보를 별도의 재사용 가능한 컴포넌트로 분리합니다. 이 페이지를 완료했을 때, 앱은 [live example](https://angular.io/generated/live-examples/toh-pt3/eplnkr.html)/[download example](https://angular.io/generated/zips/toh-pt3/toh-pt3.zip)과 같이 보일 것입니다.
+
+## 시작하기 전에
