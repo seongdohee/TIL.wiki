@@ -1,4 +1,4 @@
-# Master Detail
+# Master/Detail
 
 이 페이지에서는, Tour of Heroes 앱에 히어로의 목록 표시 기능을 확장하고, 사용자가 히어로를 선택하고 상세 정보를 볼 수 있도록 할 것입니다.
 
