@@ -204,7 +204,7 @@ src/app/app.component.ts (styled heroes)
 ```
 app.component.ts (template excerpt)
 ```
-```javascript
+```html
 <li *ngFor="let hero of heroes" (click)="onSelect(hero)">
   ...
 </li>
