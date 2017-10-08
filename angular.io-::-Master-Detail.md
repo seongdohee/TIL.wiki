@@ -257,6 +257,10 @@ EXCEPTION: TypeError: Cannot read property 'name' of undefined in [null]
 `selectedHero.name`가 템플릿에 표시되더라도, 히어로가 선택될 때까지 상세 정보를 DOM 밖으로 유지해야 합니다.
 
 `<div>`를 추가하여 템플릿의 히어로 상세 정보 HTML를 하위 엘리먼트로 수정합니다. 그다음에 `ngIf` 내장 지시자를 추가하고 컴포넌트의 `selectedHero` 프로퍼티를 설정합니다.
+
+```
+src/app/app.component.ts (ngIf)
+```
 ```html
 <div *ngIf="selectedHero">
   <h2>{{selectedHero.name}} details!</h2>
@@ -267,4 +271,5 @@ EXCEPTION: TypeError: Cannot read property 'name' of undefined in [null]
   </div>
 </div>
 ```
+
 > `ngIf`의 앞부분에 (`*`) 특수문자를 잊지마세요.
