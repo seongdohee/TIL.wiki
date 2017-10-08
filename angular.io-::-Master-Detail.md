@@ -211,3 +211,5 @@ app.component.ts (template excerpt)
 ``` 
 괄호는 `<li>` 엘리먼트의 `click` 이벤트를 대상으로 식별합니다. `onSelect(hero)` 표현식은 `AppComponent`의 `onSelect()` 메서드를 호출하여 템플릿 입력 변수 `hero`를 인자로 전달합니다. 이 인자는 이전에 `ngFor` 지시자에서 정의한 `hero` 변수와 같습니다. (`let hero` 부분)
 > [User input](https://angular.io/guide/user-input)페이지와 [Template Syntax](https://angular.io/guide/template-syntax)페이지의 [Event binding](https://angular.io/guide/template-syntax#event-binding)부분을 자세히 알아보십시오.
+
+#### 선택한 히어로를 나타내는 event handler 추가
