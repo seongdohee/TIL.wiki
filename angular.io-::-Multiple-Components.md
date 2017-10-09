@@ -51,3 +51,5 @@ import { Component } from '@angular/core';
 export class HeroDetailComponent {
 }
 ```
+
+컴포넌트를 정의하려면, 항상 `Component` 심볼을 import 해야합니다.
