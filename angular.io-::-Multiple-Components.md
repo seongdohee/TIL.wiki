@@ -9,3 +9,20 @@
 ## 시작하기 전에
 
 이 페이지를 시작하기 전에, Tour of Heroes의 구조가 다음 구조가 일치하는지 확인하십시오. 일치하지 않는다면, 이전 페이지로 돌아가십시오.
+```
+angular-tour-of-heroes
+│
+├ src
+│ ├ app
+│ │ ├ app.component.ts
+│ │ └ app.module.ts
+│ │
+│ ├ main.ts 
+│ ├ index.html
+│ ├ styles.css
+│ ├ systemjs.config.js
+│ └ tsconfig.json
+│ 
+├ node_modules ...
+└ package.json
+```
