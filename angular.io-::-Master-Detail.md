@@ -286,5 +286,13 @@ src/app/app.component.ts (ngIf)
 
 선택된 히어로의 상세 정보가 히어로 목록 아래에 나타나지만, 선택한 히어로를 목록 자체에서 식별하는 것은 어렵습니다.
 
-위에서 추가한 `styles` 메타데이터에는 `selected`라는 커스텀 CSS 선택자 클래스가 있습니다. 선택된 히어로를 더 잘 식별할 수 있게 하기 위해서 사용자가 히어로 이름을 클릭할 때 이 `selected` 클래스를 `<li>`에 적용할 것입니다. 예를 들어, 사용자가 "Magneta"를 클릭하면 다음과 같이 기존과 다르지만 비슷한 배경 색상으로 렌더 되야 합니다.  
+위에서 추가한 `styles` 메타데이터에는 `selected`라는 커스텀 CSS 선택자 클래스가 있습니다. 선택된 히어로를 더 잘 식별할 수 있게 하기 위해서 사용자가 히어로 이름을 클릭할 때 이 `selected` 클래스를 `<li>`에 적용할 것입니다. 예를 들어, 사용자가 "Magneta"를 클릭하면 다음과 같이 기존과 다르지만 비슷한 배경 색상으로 렌더 되야 합니다.<br/><br/>
 ![](https://angular.io/generated/images/guide/toh/heroes-list-selected.png)
+<br/><br/>
+템플릿에서 아래와 같이 `<li>`에 `[class.selected]`를 바인딩 하십시오.
+```
+app.component.ts (setting the CSS class)
+```
+```javascript
+[class.selected]="hero === selectedHero"
+```
