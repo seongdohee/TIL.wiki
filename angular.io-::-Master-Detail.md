@@ -288,7 +288,7 @@ src/app/app.component.ts (ngIf)
 
 위에서 추가한 `styles` 메타데이터에는 `selected`라는 커스텀 CSS 선택자 클래스가 있습니다. 선택된 히어로를 더 잘 식별할 수 있게 하기 위해서 사용자가 히어로 이름을 클릭할 때 이 `selected` 클래스를 `<li>`에 적용할 것입니다. 예를 들어, 사용자가 "Magneta"를 클릭하면 다음과 같이 기존과 다르지만 비슷한 배경 색상으로 렌더 되야 합니다.<br/><br/>
 ![](https://angular.io/generated/images/guide/toh/heroes-list-selected.png)
-<br/>
+<br/><br/>
 템플릿에서 아래와 같이 `<li>`에 `[class.selected]`를 바인딩 하십시오.
 ```
 app.component.ts (setting the CSS class)
@@ -314,7 +314,7 @@ app.component.ts (styling each hero)
 "Magneta"를 클릭한 후에, 다음과 같아 보일 것입니다.
 <br/><br/>
 ![](https://angular.io/generated/images/guide/toh/heroes-list-1.png)
-<br/><br/>
+<br/>
 
 다음은 현재 `app.component.ts` 입니다.
 ```
@@ -429,3 +429,8 @@ export class AppComponent {
 - 히어로를 선택 및 히어로 상세 정보 보기 기능을 추가하였습니다.
 - 컴포넌트 템플릿에 `ngIf`와 `ngFor` 내장 지시자를 사용하는 법을 배웠습니다.
 
+앱은 [live example](https://angular.io/generated/live-examples/toh-pt2/eplnkr.html)/[download example](https://angular.io/generated/zips/toh-pt2/toh-pt2.zip)과 같이 보일 것입니다.
+
+## 다음 장에서는?
+
+The Tour of Heroes을 확장했지만 아직 완성한 것은 아닙니다. 그리고 앱은 하나의 컴포넌트 덩어리가 되어서는 안됩니다. 다음 [페이지]()에서는 앱을 하위 컴포넌트들로 분할하여 사용할 것입니다.
