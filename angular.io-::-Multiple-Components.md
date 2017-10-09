@@ -7,3 +7,5 @@
 이 페이지에서는 첫번째 단계로 히어로 상세 정보를 별도의 재사용 가능한 컴포넌트로 분리합니다. 이 페이지를 완료했을 때, 앱은 [live example](https://angular.io/generated/live-examples/toh-pt3/eplnkr.html)/[download example](https://angular.io/generated/zips/toh-pt3/toh-pt3.zip)과 같이 보일 것입니다.
 
 ## 시작하기 전에
+
+이 페이지를 시작하기 전에, Tour of Heroes의 구조가 다음 구조가 일치하는지 확인하십시오. 일치하지 않는다면, 이전 페이지로 돌아가십시오.
