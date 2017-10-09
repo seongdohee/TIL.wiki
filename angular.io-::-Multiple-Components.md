@@ -35,7 +35,7 @@ angular-tour-of-heroes
 파일 및 컴포넌트는 Angular [style 가이드](https://angular.io/guide/styleguide#naming)에 서술된 표준을 따릅니다.
 
 - 컴포넌트 클래스명은 파스칼 표기법으로 명명되어야 하며, "Component"라는 단어로 끝나야합니다. 히어로 상세 정보 컴포넌트는 `HeroDetailComponent` 입니다.
-- 컴포넌트 파일명은 각 단어 사이를 `-`로 구분하는 *[lower dash case](https://angular.io/guide/glossary#dash-case)*를 사용하고, `.component.ts`로 끝나야 합니다. `HeroDetailComponent` 클래스는 
+- 컴포넌트 파일명은 각 단어 사이를 `-`로 구분하는 [*lower dash case*](https://angular.io/guide/glossary#dash-case)를 사용하고, `.component.ts`로 끝나야 합니다. `HeroDetailComponent` 클래스는 
 `hero-detail.component.ts` 파일에 있습니다.
 
 다음과 같이 `HeroDetailComponent `를 작성합니다.
