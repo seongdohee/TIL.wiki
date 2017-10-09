@@ -279,3 +279,8 @@ src/app/app.component.ts (ngIf)
 선택된 히어로가 없을 때, `ngIf` 지시자는 DOM에서 히어로 상세 정보 HTML을 삭제합니다.
 
 사용자가 히어로를 선택할 때 `selectedHero`가 정의되며, `ngIf`는 히어로 세부 정보 HTML을 DOM에 추가하고 nested 바인딩을 확인합니다.
+
+> `ngIf` 및 `ngFor`에 대한 자세한 내용은 [Structural Directives](https://angular.io/guide/structural-directives) 페이지와 [Template Syntax](https://angular.io/guide/template-syntax) 페이지의 [Built-in directives](https://angular.io/guide/template-syntax#directives) 부분을 참고하십시오.
+
+#### 선택된 히어로의 styles
+
