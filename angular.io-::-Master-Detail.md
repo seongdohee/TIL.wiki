@@ -433,4 +433,4 @@ export class AppComponent {
 
 ## 다음 장에서는?
 
-The Tour of Heroes을 확장했지만 아직 완성한 것은 아닙니다. 그리고 앱은 하나의 컴포넌트 덩어리가 되어서는 안됩니다. 다음 [페이지]()에서는 앱을 하위 컴포넌트들로 분할하여 사용할 것입니다.
+The Tour of Heroes을 확장했지만 아직 완성한 것은 아닙니다. 그리고 앱은 하나의 컴포넌트 덩어리가 되어서는 안됩니다. [다음 페이지](https://github.com/seongdohee/TIL/wiki/angular.io-::-Multiple-Components)에서는 앱을 하위 컴포넌트들로 분할하여 사용할 것입니다.
