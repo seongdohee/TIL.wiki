@@ -296,3 +296,5 @@ app.component.ts (setting the CSS class)
 ```javascript
 [class.selected]="hero === selectedHero"
 ```
+(`hero === selectedHero`) 표현식이 `true`일 때, Angular는 `selected` 클래스를 추가합니다. 표현식이 `false` 일때는 `selected` 클래스를 삭제합니다.
+> [`class`] 바인딩에 대한 더 자세한 내용은 [Template Syntax](https://angular.io/guide/template-syntax#ngClass) 가이드를 참고하십시오.
