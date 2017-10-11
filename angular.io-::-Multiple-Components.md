@@ -53,3 +53,5 @@ export class HeroDetailComponent {
 ```
 
 컴포넌트를 정의하려면, 항상 `Component` 심볼을 import 해야합니다.
+
+`@Component` 데코레이터는 컴포넌트를 위한 Angular 메타데이터를 제공합니다. `hero-detail` CSS 선택자는 
