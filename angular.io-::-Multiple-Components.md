@@ -60,4 +60,25 @@ export class HeroDetailComponent {
 
 ### 히어로 상세 템플릿
 
-히어로 상세 보기 기능을 `HeroDetailComponent`로 이동하려면, 
+히어로 상세 보기 기능을 `HeroDetailComponent`로 이동하려면, `AppComponent` 템플릿의 최하단에서 히어로 상세 내용을 잘라내기하여 `@Component` 메타데이터의 새 템플릿 프로퍼티로 붙여넣으십시오.
+
+`HeroDetailComponent`는 선택되지 않은 히어로를 가지고 있습니다. 모든 템플릿에서 "selectedHero"를 "hero"로 수정합니다. 작업을 완료하면, 새 템플릿은 아래와 같을 것입니다.
+
+```
+src/app/hero-detail.component.ts (template)
+```
+```javascript
+@Component({
+  selector: 'hero-detail',
+  template: `
+    <div *ngIf="hero">
+      <h2>{{hero.name}} details!</h2>
+      <div><label>id: </label>{{hero.id}}</div>
+      <div>
+        <label>name: </label>
+        <input [(ngModel)]="hero.name" placeholder="name"/>
+      </div>
+    </div>
+  `
+})
+```
