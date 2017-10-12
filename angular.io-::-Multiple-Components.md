@@ -82,3 +82,13 @@ src/app/hero-detail.component.ts (template)
   `
 })
 ```
+
+### *hero* 프로퍼티 추가
+
+`HeroDetailComponent` 템플릿은 컴포넌트의 `hero` 프로퍼티를 바인딩됩니다. 다음과 같이 `HeroDetailComponent`에 프로퍼티를 추가합니다.
+```
+src/app/hero-detail.component.ts (hero property)
+```
+```javascript
+hero: Hero;
+```
