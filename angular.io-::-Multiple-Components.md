@@ -92,3 +92,4 @@ src/app/hero-detail.component.ts (hero property)
 ```javascript
 hero: Hero;
 ```
+`hero` 프로퍼티는 `Hero`의 인스턴스 타입으로 지정되었습니다. `Hero` 클래스는 여전히 `app.component.ts` 파일에 있습니다. 
