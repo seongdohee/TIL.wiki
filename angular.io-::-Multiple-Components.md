@@ -54,4 +54,9 @@ export class HeroDetailComponent {
 
 컴포넌트를 정의하려면, 항상 `Component` 심볼을 import 해야합니다.
 
-`@Component` 데코레이터는 컴포넌트를 위한 Angular 메타데이터를 제공합니다. `hero-detail` CSS 선택자는 
+`@Component` 데코레이터는 컴포넌트를 위한 Angular 메타데이터를 제공합니다. `hero-detail` CSS 선택자는 상위 컴포넌트 템플릿 내부의 컴포넌트를 식별하는 엘리먼트 태그와 일치합니다. 이 튜토리얼 마지막 부분에서, `<hero-detail>` 엘리먼트를 `AppComponent` 템플릿에 추가할 것입니다.
+
+컴포넌트 클래스는 항상 다른 위치로 `import` 하기 때문에, 마찬가지로 해당 컴포넌트 클래스를 `export` 하십시오.
+
+### 히어로 상세 템플릿
+
