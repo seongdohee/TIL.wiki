@@ -92,4 +92,29 @@ src/app/hero-detail.component.ts (hero property)
 ```javascript
 hero: Hero;
 ```
-`hero` 프로퍼티는 `Hero`의 인스턴스 타입으로 지정되었습니다. `Hero` 클래스는 여전히 `app.component.ts` 파일에 있습니다. 
+`hero` 프로퍼티는 `Hero`의 인스턴스 타입으로 지정되었습니다. `Hero` 클래스는 여전히 `app.component.ts` 파일에 있습니다. 이제 `Hero` 클래스의 참조를 필요로 하는 두 컴포넌트가 있습니다. Angular [style 가이드](https://angular.io/guide/styleguide)는 파일 당 하나의 클래스를 권장합니다.
+
+`Hero` 클래스를 `app.component.ts`에서 자신의 `hero.ts` 파일로 이동합니다.
+
+```
+src/app/hero.ts
+```
+```javascript
+export class Hero {
+  id: number;
+  name: string;
+}
+```
+
+이제 `Hero` 클래스는 하나의 파일에 있으며, `AppComponent`와 `HeroDetailComponent`가 import 하고 있습니다. 
+`app.component.ts` 파일과 `hero-detail.component.ts` 파일의 맨 위에 다음 `import` 문을 추가하십시오.
+
+```
+src/app/hero.ts
+```
+```javascript
+export class Hero {
+  id: number;
+  name: string;
+}
+```
