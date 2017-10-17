@@ -115,3 +115,5 @@ src/app/hero-detail.component.ts
 ```javascript
 import { Hero } from './hero';
 ```
+
+### *hero* 프로퍼티를 *input* 프로퍼티로 설정
