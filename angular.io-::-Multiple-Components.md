@@ -106,7 +106,7 @@ export class Hero {
 }
 ```
 
-이제 `Hero` 클래스는 하나의 파일에 있으며, `AppComponent`와 `HeroDetailComponent`가 import 하고 있습니다. 
+이제 `Hero` 클래스는 자신의 파일에 있으며, `AppComponent`와 `HeroDetailComponent`가 import 하고 있습니다. 
 `app.component.ts` 파일과 `hero-detail.component.ts` 파일의 맨 위에 다음 `import` 문을 추가하십시오.
 
 ```
