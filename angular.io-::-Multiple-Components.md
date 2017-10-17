@@ -110,11 +110,8 @@ export class Hero {
 `app.component.ts` 파일과 `hero-detail.component.ts` 파일의 맨 위에 다음 `import` 문을 추가하십시오.
 
 ```
-src/app/hero.ts
+src/app/hero-detail.component.ts
 ```
 ```javascript
-export class Hero {
-  id: number;
-  name: string;
-}
+import { Hero } from './hero';
 ```
